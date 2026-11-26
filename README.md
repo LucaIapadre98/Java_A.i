@@ -6,6 +6,21 @@ conversare con un modello AI locale tramite Ollama.
 Il progetto non usa una chiave API OpenAI e non invia i messaggi a servizi
 esterni: Ollama gira sul tuo computer e riceve le richieste dal backend.
 
+## Leggenda dei punti trattati
+
+- [Tecnologie utilizzate](#tecnologie-utilizzate): tecnologie e strumenti usati dal progetto.
+- [Come funziona il progetto](#come-funziona-il-progetto): percorso di una richiesta dalla chat fino ad Ollama.
+- [Struttura del codice](#struttura-del-codice): ruolo delle principali classi Java.
+- [Requisiti](#requisiti): software necessario per avviare il progetto.
+- [Configurazione](#configurazione): indirizzo di Ollama, porta e modello configurato.
+- [Avvio del backend](#avvio-del-backend): comando per avviare Spring Boot.
+- [Avvio del frontend React](#avvio-del-frontend-react): comando per avviare l'interfaccia.
+- [Verifica che Ollama funzioni](#verifica-che-ollama-funzioni): controlli e test diretto del modello.
+- [Testare l'endpoint del backend](#testare-lendpoint-del-backend): richiesta di esempio da PowerShell.
+- [Risposte ed errori](#risposte-ed-errori): codici HTTP restituiti dal backend.
+- [Eseguire i test automatici](#eseguire-i-test-automatici): comando Maven per i test.
+- [Problemi comuni](#problemi-comuni): soluzioni agli errori più frequenti.
+
 ## Tecnologie utilizzate
 
 - Java 21
